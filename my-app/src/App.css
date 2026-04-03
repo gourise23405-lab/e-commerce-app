@@ -1,0 +1,217 @@
+/* 🌍 Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 🌐 App */
+.app {
+  background: #f3f3f3;
+  color: #000;
+  min-height: 100vh;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* 🌙 Dark Mode */
+.app.dark {
+  background: #121212;
+  color: #fff;
+}
+
+/* 🧭 Navbar */
+nav {
+  background: #131921;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 🔍 Search */
+.search-bar {
+  margin: 20px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-bar button {
+  padding: 10px;
+  margin-left: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #ff9900;
+  cursor: pointer;
+}
+
+/* 🛍️ Products */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 📦 Card */
+.card {
+  width: 250px;
+  padding: 15px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* 🖼️ Image */
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 🟡 Button */
+button {
+  background: #f0c14b;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #ff9900;
+  color: white;
+}
+
+/* 🌙 Dark Card */
+.app.dark .card {
+  background: #1e1e1e;
+}
+
+/* ========================= */
+/* 🛒 AMAZON CART UI */
+/* ========================= */
+
+.cart-container {
+  padding: 20px;
+}
+
+.cart-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LEFT */
+.cart-items {
+  flex: 3;
+}
+
+/* Cart Card */
+.cart-card {
+  display: flex;
+  background: white;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.cart-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-info {
+  margin-left: 15px;
+  text-align: left;
+}
+
+/* Quantity buttons */
+.qty {
+  margin-top: 10px;
+}
+
+.qty button {
+  padding: 5px 10px;
+  margin: 5px;
+}
+
+/* RIGHT */
+.cart-summary {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+}
+
+/* Checkout button */
+.checkout-btn {
+  background: #ff9900;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.checkout-btn:hover {
+  background: #e68a00;
+}
+
+/* 🌙 Dark Cart */
+.app.dark .cart-card,
+.app.dark .cart-summary {
+  background: #1e1e1e;
+}
+
+/* ========================= */
+/* 💳 CHECKOUT PAGE */
+/* ========================= */
+
+input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .cart-layout {
+    flex-direction: column;
+  }
+
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
